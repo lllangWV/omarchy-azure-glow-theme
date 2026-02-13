@@ -1,0 +1,35 @@
+{
+  "name": "azure-glow",
+  "displayName": "Azure Glow",
+  "description": "A deep midnight blue theme with electric cyan and azure accents. Designed to match the Omarchy Azure Glow desktop theme.",
+  "version": "0.1.0",
+  "publisher": "lllangWV",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Azure Glow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/azure-glow-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lllangWV/omarchy-azure-glow-theme"
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "azure",
+    "cyan",
+    "blue",
+    "omarchy"
+  ]
+}
